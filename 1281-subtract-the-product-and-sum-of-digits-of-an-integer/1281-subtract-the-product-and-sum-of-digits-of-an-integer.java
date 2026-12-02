@@ -5,8 +5,8 @@ class Solution {
 
         while (n > 0) {
             int digit = n % 10;
-            product *= digit;
-            sum += digit;
+            product = product * digit;
+            sum = sum + digit;
             n /= 10;
         }
 
