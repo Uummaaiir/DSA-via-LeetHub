@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0067-add-binary) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1588-sum-of-all-odd-length-subarrays) |
 ## Prefix Sum
