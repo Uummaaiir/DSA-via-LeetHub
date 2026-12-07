@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2413-smallest-even-multiple](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Prefix Sum
 |  |
@@ -64,4 +65,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0002-add-two-numbers) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
