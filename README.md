@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2652-sum-multiples) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -73,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2413-smallest-even-multiple) |
+## Enumeration
+|  |
+| ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/3345-smallest-divisible-digit-product-i) |
 <!---LeetCode Topics End-->
