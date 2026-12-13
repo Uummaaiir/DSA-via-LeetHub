@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2169-count-operations-to-obtain-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2169-count-operations-to-obtain-zero) |
 | [2413-smallest-even-multiple](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2544-alternating-digit-sum](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2544-alternating-digit-sum) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0258-add-digits) |
+| [2169-count-operations-to-obtain-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2169-count-operations-to-obtain-zero) |
 ## Two Pointers
 |  |
 | ------- |
