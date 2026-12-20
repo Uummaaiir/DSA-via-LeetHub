@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Linked List
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0002-add-two-numbers) |
+| [0231-power-of-two](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0509-fibonacci-number) |
 ## Number Theory
 |  |
