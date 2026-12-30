@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2525-categorize-box-according-to-criteria](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2525-categorize-box-according-to-criteria) |
 | [2544-alternating-digit-sum](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2544-alternating-digit-sum) |
 | [2652-sum-multiples](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2652-sum-multiples) |
+| [2739-total-distance-traveled](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2739-total-distance-traveled) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/3099-harshad-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0258-add-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2180-count-integers-with-even-digit-sum) |
+| [2739-total-distance-traveled](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2739-total-distance-traveled) |
 ## Two Pointers
 |  |
 | ------- |
