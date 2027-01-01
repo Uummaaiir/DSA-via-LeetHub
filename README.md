@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1137-n-th-tribonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1518-water-bottles](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1837-sum-of-digits-in-base-k](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1837-sum-of-digits-in-base-k) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/0258-add-digits) |
+| [1518-water-bottles](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/1518-water-bottles) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2169-count-operations-to-obtain-zero) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2739-total-distance-traveled](https://github.com/Uummaaiir/DSA-via-LeetHub/tree/master/2739-total-distance-traveled) |
